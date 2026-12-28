@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import Link from "next/link";
+import { LogoMark } from "@/components/LogoMark";
 import { ThemeToggle } from "@/components/ThemeToggle";
 import "./globals.css";
 
@@ -37,18 +38,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <header className="sticky top-0 z-30 border-b border-border bg-surface/95 backdrop-blur">
           <div className="mx-auto flex h-14 max-w-5xl items-center justify-between gap-3 px-4">
-            <Link href="/" className="flex items-center gap-2.5 rounded-md">
-              <svg
-                viewBox="0 0 24 24"
-                className="size-7 text-accent"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="2"
-                aria-hidden="true"
-              >
-                <path d="M12 3 4 7v10l8 4 8-4V7z" strokeLinejoin="round" />
-                <path d="M4 12h16" />
-              </svg>
+            <Link
+              href="/"
+              aria-label="Equilibra, página inicial"
+              className="flex items-center gap-2.5 rounded-md"
+            >
+              <LogoMark className="size-8" />
               <span className="leading-tight">
                 <span className="block text-base font-semibold">Equilibra</span>
                 <span className="hidden text-xs text-muted sm:block">

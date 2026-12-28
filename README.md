@@ -93,6 +93,7 @@ src/
     layout.tsx, page.tsx, globals.css
   components/
     Equilibra.tsx               # busca, atalhos, prato, resumo e dose
+    LogoMark.tsx                # marca (mesmo desenho de app/icon.svg, o favicon)
     ThemeToggle.tsx
   data/taco.json                # TACO, por 100 g
   lib/

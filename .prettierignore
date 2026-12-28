@@ -1,0 +1,4 @@
+.claude/skills/
+package-lock.json
+# Gerado a partir das planilhas da TACO
+src/data/taco.json

@@ -106,3 +106,7 @@ src/
 ```
 
 Os testes ficam ao lado do código (`*.test.ts`).
+
+## Licença
+
+Código sob a licença [MIT](LICENSE). Os dados da TACO e do IBGE seguem os termos das fontes originais, citadas acima.
